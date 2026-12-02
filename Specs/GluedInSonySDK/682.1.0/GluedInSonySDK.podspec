@@ -31,6 +31,7 @@ Pod::Spec.new do |s|
   s.vendored_frameworks = 'GluedInSDK.xcframework'
   
   s.dependency 'GluedInSonyCoreSDK', '682.1.0'
+  s.dependency 'GluedInSonyCreatorSDK', '682.0.0'
   s.dependency 'GluedInSonyFeedSDK', '682.1.0'
   s.dependency 'GluedInSonyRewardSDK', '682.1.0'
 
