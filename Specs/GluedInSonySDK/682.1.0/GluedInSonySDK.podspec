@@ -27,11 +27,10 @@ Pod::Spec.new do |s|
   s.platform     = :ios, "15.0"
   s.ios.deployment_target = "15.0"
   s.swift_version = "5.1"
-  s.source       = { :http => "https://dg824galpjzhq.cloudfront.net/GluedInSony/GluedInSonySDK/682.1.0/GluedInSDK.zip", :type => "zip", :sha256 => "8a0a33c83bcc7fcb4f099d2f6f6f62ff0075dd5e74ac605c97779028337b0628"}
+  s.source       = { :http => "https://dg824galpjzhq.cloudfront.net/GluedInSony/GluedInSonySDK/682.1.0/682.1.0/GluedInSDK.zip", :type => "zip", :sha256 => "69c6e6d52246375110aec93c6d48205cb5862b754064c793b9566928f3254f98"}
   s.vendored_frameworks = 'GluedInSDK.xcframework'
   
   s.dependency 'GluedInSonyCoreSDK', '682.1.0'
-  s.dependency 'GluedInSonyCreatorSDK', '682.0.0'
   s.dependency 'GluedInSonyFeedSDK', '682.1.0'
   s.dependency 'GluedInSonyRewardSDK', '682.1.0'
 
