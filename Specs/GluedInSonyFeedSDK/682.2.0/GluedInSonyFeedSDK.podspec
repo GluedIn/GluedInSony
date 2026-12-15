@@ -28,7 +28,7 @@ Pod::Spec.new do |s|
   s.platform     = :ios, "15.0"
   s.ios.deployment_target = "15.0"
   s.swift_version = "5.1"
-  s.source       = { :http => "https://dg824galpjzhq.cloudfront.net/GluedInSony/GluedInSonyFeedSDK/682.2.0/682.2.0/GluedInFeedSDK.zip", :type => "zip", :sha256 => "6211dfd36601fd5c5b12c8a2b83391f81a0aff5bea11e780a96de513c387a25e" }
+  s.source       = { :http => "https://dg824galpjzhq.cloudfront.net/GluedInSony/GluedInSonyFeedSDK/682.2.0/682.2.1/GluedInFeedSDK.zip", :type => "zip", :sha256 => "bb9dc04ed9d706520a69b908eac5ab7d326b04a4c63bc2887378e0032081f24d" }
   s.vendored_frameworks = 'GluedInFeedSDK.xcframework', 'SPNGodavariPlayer.xcframework'
   
   s.dependency 'GluedInSonyCoreSDK', '682.2.0'
